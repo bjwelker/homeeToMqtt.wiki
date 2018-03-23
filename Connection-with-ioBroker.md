@@ -1,8 +1,8 @@
-#ioBroker & homeemqtt
+# ioBroker & homeemqtt
 To use hommeetomqtt with ioBroker you need to do a few things.
 
 
-##Starting in ioBroker
+## Starting in ioBroker
 First of all you need to install the MQTT Adapter within ioBroker. Click Adapters and search for the MQTT Broker/Client Adapter.
 
 ![Adapter Install](https://github.com/bjwelker/homeeToMqtt/blob/master/images/iobroker_mqtt_adapter.png)
@@ -17,12 +17,12 @@ Fire up the adapter under instances by clicking the red arrow behind the mqtt.x 
 
 Now you are ready for step **2!**
 
-##Setting up homeetomqtt
+## Setting up homeetomqtt
 SSH into the system you want to run homeetomqtt and jump to the folder where you want to download to. Now start downloading homeetomqtt by typing `> git clone https://github.com/odig/homeeToMqtt.git` after the git clone is done jump to the homeetomqtt folder `> cd homeetomqtt` and install the nodeJS modules homeetomqtt needs to run `> npm i`
 
 Now you got everything beside the config so lets create one! `> touch config.json` and edit it `> nano config.json`
 
-##The config.json
+## The config.json
 Since we want human readable objects in ioBroker we need the following config settings to run.
 
 ```
